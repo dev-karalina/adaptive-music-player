@@ -5,8 +5,8 @@ from pathlib import Path
 import time
 import re
 
-CLIENT_ID = "6a11b256091b4d5db98cc76d2d5cd973"
-CLIENT_SECRET = "243ca53cc88c456d9d907d0fe2793840"
+CLIENT_ID = ""
+CLIENT_SECRET = ""
 REDIRECT_URI = "http://127.0.0.1:8000/callback"
 
 BASE_DIR = Path(__file__).parent
